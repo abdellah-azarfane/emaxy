@@ -1,0 +1,1 @@
+/home/abosafiya/.config/emacs/elpaca/sources/org-roam/org-roam-capture.el

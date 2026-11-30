@@ -1,0 +1,1 @@
+/home/abosafiya/.config/emacs/elpaca/sources/string-inflection/string-inflection.el

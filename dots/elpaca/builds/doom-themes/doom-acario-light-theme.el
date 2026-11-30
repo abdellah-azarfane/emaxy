@@ -1,0 +1,1 @@
+/home/abosafiya/.config/emacs/elpaca/sources/themes/themes/doom-acario-light-theme.el

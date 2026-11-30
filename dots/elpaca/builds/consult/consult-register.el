@@ -1,0 +1,1 @@
+/home/abosafiya/.config/emacs/elpaca/sources/consult/consult-register.el

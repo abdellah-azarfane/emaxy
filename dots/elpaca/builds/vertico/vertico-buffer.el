@@ -1,0 +1,1 @@
+/home/abosafiya/.config/emacs/elpaca/sources/vertico/extensions/vertico-buffer.el

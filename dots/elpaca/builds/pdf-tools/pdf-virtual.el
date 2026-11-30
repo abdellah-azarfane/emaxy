@@ -1,0 +1,1 @@
+/home/abosafiya/.config/emacs/elpaca/sources/pdf-tools/lisp/pdf-virtual.el

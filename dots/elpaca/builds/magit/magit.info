@@ -1,0 +1,214 @@
+This is magit.info, produced by makeinfo version 7.3 from magit.texi.
+
+     Copyright (C) 2015-2026 Jonas Bernoulli
+     <emacs.magit@jonas.bernoulli.dev>
+
+     You can redistribute this document and/or modify it under the terms
+     of the GNU General Public License as published by the Free Software
+     Foundation, either version 3 of the License, or (at your option)
+     any later version.
+
+     This document is distributed in the hope that it will be useful,
+     but WITHOUT ANY WARRANTY; without even the implied warranty of
+     MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU
+     General Public License for more details.
+
+INFO-DIR-SECTION Emacs
+START-INFO-DIR-ENTRY
+* Magit: (magit).       Using Git from Emacs with Magit.
+END-INFO-DIR-ENTRY
+
+
+Indirect:
+magit.info-1: 774
+magit.info-2: 305290
+
+Tag Table:
+(Indirect)
+Node: Top774
+Node: Introduction3569
+Node: Installation8269
+Node: Installing from Melpa8597
+Node: Installing from the Git Repository9668
+Node: Post-Installation Tasks12863
+Node: Getting Started14144
+Node: Interface Concepts19951
+Node: Modes and Buffers20330
+Ref: Switching Buffers21828
+Ref: Naming Buffers26480
+Ref: Quitting Windows29453
+Ref: Automatic Refreshing of Magit Buffers31256
+Ref: Automatic Saving of File-Visiting Buffers33986
+Ref: Automatic Reverting of File-Visiting Buffers34981
+Ref: Risk of Reverting Automatically39798
+Node: Sections42065
+Ref: Section Movement42870
+Ref: Section Visibility48236
+Ref: Section Hooks55246
+Ref: Section Types and Values57567
+Ref: Section Options59532
+Node: Transient Commands59911
+Node: Transient Arguments and Buffer Variables61385
+Node: Completion Confirmation and the Selection68394
+Ref: Action Confirmation68655
+Ref: Completion and Confirmation77012
+Ref: The Selection80049
+Ref: The hunk-internal region82786
+Ref: Support for Completion Frameworks83710
+Ref: Additional Completion Options87783
+Node: Mouse Support88233
+Node: Running Git88809
+Ref: Viewing Git Output88929
+Ref: Git Process Status90920
+Ref: Running Git Manually92018
+Ref: Git Executable94591
+Ref: Global Git Arguments97478
+Ref: Mapping Git Hooks to Lisp Hooks98193
+Node: Inspecting102001
+Node: Status Buffer103148
+Ref: Status Sections107945
+Ref: Status File List Sections111407
+Ref: Status Log Sections113977
+Ref: Status Header Sections115006
+Ref: Status Module Sections117497
+Ref: Status Options119871
+Node: Repository List121146
+Node: Logging126131
+Ref: Refreshing Logs128862
+Ref: Log Buffer130206
+Ref: Log Margin134923
+Ref: Select from Log137986
+Ref: Reflog140108
+Ref: Cherries141661
+Node: Diffing143437
+Ref: Refreshing Diffs147382
+Ref: Commands Available in Diffs152660
+Ref: Diff Options155055
+Ref: Revision Buffer162556
+Node: Ediffing166789
+Node: References Buffer172833
+Ref: References Sections183396
+Node: Bisecting184181
+Node: Visiting Files and Blobs186705
+Ref: General-Purpose Visit Commands187147
+Ref: Visiting Files and Blobs from a Diff187965
+Node: Blaming193213
+Node: Manipulating200191
+Node: Creating Repository200533
+Node: Cloning Repository201070
+Node: Staging and Unstaging207509
+Ref: Staging from File-Visiting Buffers211437
+Node: Applying212452
+Node: Committing215001
+Ref: Initiating a Commit215626
+Ref: Creating a new commit215938
+Ref: Editing the last commit216048
+Ref: Editing any reachable commit218027
+Ref: Editing any reachable commit and rebasing immediately222440
+Ref: Options used by commit commands224088
+Ref: Used by all or most commit commands224160
+Ref: Used by all squash and fixup commands226389
+Ref: Used by specific commit commands226943
+Ref: Editing Commit Messages227267
+Ref: Using the Revision Stack229821
+Ref: Commit Pseudo Headers232781
+Ref: Commit Mode and Hooks233933
+Ref: Commit Message Conventions236642
+Node: Branching238530
+Ref: The Two Remotes238651
+Ref: Branch Commands241216
+Ref: Branch Git Variables254790
+Ref: Auxiliary Branch Commands260035
+Node: Merging261052
+Node: Resolving Conflicts265401
+Node: Rebasing270771
+Ref: Editing Rebase Sequences275968
+Ref: Information About In-Progress Rebase281197
+Ref: Rebasing-Footnote-1290189
+Node: Cherry Picking290785
+Ref: Reverting295093
+Node: Resetting296453
+Node: Stashing298277
+Node: Transferring305290
+Node: Remotes305512
+Ref: Remote Commands305609
+Ref: Remote Git Variables309553
+Node: Fetching311486
+Node: Pulling313969
+Node: Pushing315507
+Node: Plain Patches320427
+Node: Maildir Patches321898
+Node: Miscellaneous323377
+Node: Tagging323723
+Node: Notes325616
+Node: Submodules327951
+Ref: Listing Submodules328112
+Ref: Submodule Transient330173
+Node: Subtree332526
+Node: Worktree334457
+Node: Sparse checkouts335772
+Node: Bundle338544
+Node: Common Commands338919
+Node: Wip Modes341545
+Ref: Wip Graph346119
+Node: Commands for Buffers Visiting Files348365
+Node: Minor Mode for Buffers Visiting Blobs357037
+Node: Customizing358200
+Node: Per-Repository Configuration359792
+Node: Essential Settings362046
+Ref: Safety362335
+Ref: Performance364010
+Ref: Log Performance366801
+Ref: Diff Performance368100
+Ref: Refs Buffer Performance369441
+Ref: Committing Performance370014
+Ref: Microsoft Windows Performance370994
+Ref: MacOS Performance372081
+Ref: Global Bindings372964
+Ref: Essential Settings-Footnote-1375137
+Node: Plumbing375219
+Node: Calling Git376044
+Ref: Getting a Value from Git377503
+Ref: Calling Git for Effect381121
+Node: Section Plumbing387268
+Ref: Creating Sections387420
+Ref: Section Selection391230
+Ref: Matching Sections392927
+Node: Refreshing Buffers398829
+Node: Conventions401969
+Ref: Theming Faces402133
+Node: FAQ410166
+Node: FAQ - How to ...?410602
+Ref: How to pronounce Magit?410735
+Ref: How to show git's output?411427
+Ref: How to install the gitman info manual?412044
+Ref: How to show diffs for gpg-encrypted files?412849
+Ref: How does branching and pushing work?413258
+Ref: Should I disable VC?413422
+Ref: The diff/log is filtered to one file; how do I show all changes413905
+Node: FAQ - Issues and Errors414277
+Ref: Magit is slow414422
+Ref: I changed several thousand files at once and now Magit is unusable414568
+Ref: I am having problems committing415107
+Ref: I am using MS Windows and cannot push with Magit415372
+Ref: I am using macOS and SOMETHING works in shell but not in Magit415770
+Ref: Expanding a file to show the diff causes it to disappear416357
+Ref: Point is wrong in the COMMIT_EDITMSG buffer416707
+Ref: The mode-line information isn't always up-to-date417531
+Ref: A branch and tag sharing the same name breaks SOMETHING418362
+Ref: My Git hooks work on the command-line but not inside Magit419010
+Ref: git-commit-mode isn't used when committing from the command-line419602
+Ref: Point ends up inside invisible text when jumping to a file-visiting buffer421590
+Ref: I am no longer able to save popup defaults422182
+Node: Debugging Tools422975
+Node: Keystroke Index426910
+Node: Function and Command Index465371
+Node: Variable Index517459
+
+End Tag Table
+
+
+Local Variables:
+coding: utf-8
+Info-documentlanguage: en
+End:

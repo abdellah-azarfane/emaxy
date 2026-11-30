@@ -1,0 +1,1 @@
+/home/abosafiya/.config/emacs/elpaca/sources/magit/.dir-locals.el

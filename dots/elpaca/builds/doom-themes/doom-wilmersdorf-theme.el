@@ -1,0 +1,1 @@
+/home/abosafiya/.config/emacs/elpaca/sources/themes/themes/doom-wilmersdorf-theme.el

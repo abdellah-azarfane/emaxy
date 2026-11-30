@@ -1,0 +1,1 @@
+/home/abosafiya/.config/emacs/elpaca/sources/ghostel/lisp/ghostel-shell-command.el

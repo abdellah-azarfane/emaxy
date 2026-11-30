@@ -1,0 +1,1 @@
+/home/abosafiya/.config/emacs/elpaca/sources/just-ts-mode/just-ts-mode.el
