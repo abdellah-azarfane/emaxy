@@ -2,7 +2,7 @@
 
 ;; Global utility & prefix bindings (accessible via C-c ... or Meow Keypad SPC c ...)
 (global-set-key (kbd "C-x C-b") #'ibuffer)
-(global-set-key (kbd "C-c B")   #'switch-to-buffer)
+(global-set-key (kbd "C-c .")   #'switch-to-buffer)
 
 ;; Org & Agenda (C-c o ...)
 (global-set-key (kbd "C-c o a") #'org-agenda)
